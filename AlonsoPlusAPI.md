@@ -1,5 +1,5 @@
-# AlonsoLevelsAPI
-AlonsoLevelsAPI can be used to make some checks and modify player data easily.
+# AlonsoPlusAPI
+AlonsoPlusAPIcan be used to make some checks and modify player data easily.
 ## `com.alonsoaliaga.alonsoplus.api.AlonsoPlusAPI`
 ## Available methods
 ### `boolean isLoaded(UUID uuid)`
