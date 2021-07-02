@@ -8,14 +8,14 @@ There is only one command: **/alonsoplus**\
 Remember you can edit main command and aliases!
 
 ## Sub commands
-### /alonsolevels color
+### /alonsoplus color
 **Description:** Open color gui\
 **Permission:** none (Configurable)
 
-### /alonsolevels color \<player>
+### /alonsoplus color \<player>
 **Description:** Open color gui for player\
-**Permission:** alonsolevels.admin (Configurable)
+**Permission:** alonsoplus.admin (Configurable)
 
-### /alonsolevels reload
+### /alonsoplus reload
 **Description:** Reloads messages and some checks. (Restart recommended)\
-**Permission:** alonsolevels.admin (Configurable)
+**Permission:** alonsoplus.admin (Configurable)
