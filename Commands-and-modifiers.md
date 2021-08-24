@@ -1,4 +1,4 @@
-# Commands placeholders 💎
+# Commands placeholders 💎 (Available since 0.5-BETA ✔️)
 You'll find information about items that allows you to run commands on click.\
 PlaceholderAPI is available in all of them except the ones related to SOUNDS.\
 \
@@ -22,7 +22,7 @@ It also allows you to use different modifiers for performing the commands:\
 The modifier goes at the beginning of the command like:
 ### `[MODIFIER]thecommand`
 
-# Command modifiers 💎
+# Command modifiers 💎 (Available since 0.5-BETA ✔️)
 Available modifiers are:
 ### [PLAYER]
 - Default one, if not specified, command will be run as player.
