@@ -1,7 +1,6 @@
 # How to setup ranks correctly?
 For this guide we will be using LuckPerms as permission plugin.\
 To setup everything correctly you need to follow the following steps.
-\
 ### ⚠️ Follow this guide in order! ⚠️
 
 ## 1) Add ranked permission to donors group in luckperms.
