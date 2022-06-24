@@ -1,4 +1,4 @@
-## How to create custom placeholders? (🔰 Added in 0.6-BETA)
+## How to create custom placeholders? (Since 0.6-BETA ✔️)
 To create custom placeholders to parse follow the following format:
 ```yaml
 Placeholders:
