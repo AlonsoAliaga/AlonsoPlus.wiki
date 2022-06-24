@@ -42,4 +42,4 @@ This will make that if %vault_suffix% for the player is `{COLOR}[SOUL]` to look 
 Remember that the placeholder used (in this case %vault_suffix%) MUST include word that will be replaced, in this case `{COLOR}`.\
 If it doesnt, nothing will be replaced and placeholder will return the same as the original one.
 
-# ⚠ Make sure you read everything before creating custom placeholder.
+# ⚠ Make sure you read everything before creating custom placeholders.
