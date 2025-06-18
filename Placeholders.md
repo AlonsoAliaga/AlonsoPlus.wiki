@@ -37,12 +37,14 @@ Read [this page](https://github.com/AlonsoAliaga/AlonsoPlus/wiki/Create-custom-p
 Similar to %alonsoplus_rank_prefix%, **however**, this allows you to create/add **more placeholders** to parse.\
 Remember to use this option you MUST enable it in _**"Placeholders.Custom.Enabled"**_ in config.yml file.\
 This is an extra option in case you want to replace the color in more than one variable.\
+**Example:** %alonsoplus_custom_another_prefix% (This is a default identifier)\
+**Output:** `§bMVP§c+` (or however it's configured)
 ### %alonsoplus_custom_raw_IDENTIFIER% (🔰 Added in 0.8-BETA)
 Similar to %alonsoplus_rank_prefix_raw%, **however**, this allows you to create/add **more placeholders** to parse.\
 Remember to use this option you MUST enable it in _**"Placeholders.Custom.Enabled"**_ in config.yml file.\
 This is an extra option in case you want to replace the color in more than one variable. Returns raw color.\
-**Example:** %alonsoplus_custom_another_prefix% (This is a default identifier)\
-**Output:** `§bMVP§c+` (or however it's configured)
+**Example:** %alonsoplus_custom_raw_another_prefix% (This is a default identifier)\
+**Output:** `&bMVP§c+` (or however it's configured)
 ## 💠 **How to use `colorize` placeholders?**
 Colorized placeholders require three input: Ranked value, No ranked value and placeholder to replace.\
 - `RANKEDVALUE` Value that will be parsed if player has ranked permission from config.yml
