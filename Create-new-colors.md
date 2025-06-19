@@ -1,5 +1,6 @@
 # How to create new colors? (1.16+ example)
 
+## Example of solid color.
 ```yaml
 Colors: #Don't copy this line
   #You can create colors here. Make sure color identifiers are UNIQUE.
@@ -50,4 +51,8 @@ Colors: #Don't copy this line
       Locked: "&cYou haven't unlocked (or claimed) that yet!"
       Selected: "&aSelected! Your rank looks like this now: &bMVP{COLOR}+&b!"
       Already-selected: "&cYou already have that selected!"
+```
+## Example of gradient color.
+```yaml
+
 ```
