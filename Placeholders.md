@@ -15,6 +15,9 @@ Returns player's rank based on ranked permission and color selected. Returns raw
 ### %alonsoplus_color%
 Returns player's selected color. If player is not ranked, it returns empty string.\
 **Example:** §c or empty string
+### %alonsoplus_lastcolor% (🔰 Added in 0.8-BETA)
+Returns player's selected color, last color if gradient. If player is not ranked, it returns empty string.\
+**Example:** §c or empty string
 ### %alonsoplus_color_raw% (🔰 Added in 0.8-BETA)
 Returns player's selected color. If player is not ranked, it returns empty string. Returns raw color.\
 **Example:** &c or empty string
@@ -30,6 +33,20 @@ Remember to use only color codes, NOT WORDS. Output text is **NOT** color parsed
 Returns player's selected color. If player is not ranked or not loaded, it returns TEXT specified.\
 Remember to use only color codes, NOT WORDS. Output text is color parsed.\
 **Example:** %alonsoplus_color_parse_&8%\
+**Output:** `§a` (if player is ranked and has a color selected) or `§8` (because you specified &8)
+### %alonsoplus_lastcolor_TEXT% (🔰 Added in 0.8-BETA)
+Returns player's selected color. If color selected is gradient, returns last color, otherwise it\
+returns unique color. If player is not ranked or not loaded, it returns TEXT specified.\
+Remember to use only color codes, NOT WORDS. Output text is **NOT** color parsed.\
+**INCLUDES ADDITIONAL FORMAT**\
+**Example:** %alonsoplus_lastcolor_&8%\
+**Output:** `&a` (if player is ranked and has a color selected) or `&8` (because you specified &8)
+### %alonsoplus_lastcolor_parse_TEXT% (🔰 Added in 0.8-BETA)
+Returns player's selected color. If color selected is gradient, returns last color, otherwise it\
+returns unique color. If player is not ranked or not loaded, it returns TEXT specified.\
+Remember to use only color codes, NOT WORDS. Output text is color parsed.\
+**INCLUDES ADDITIONAL FORMAT**\
+**Example:** %alonsoplus_lastcolor_parse_&8%\
 **Output:** `§a` (if player is ranked and has a color selected) or `§8` (because you specified &8)
 ## 💠 **When or how to use `custom` placeholders?**
 Read [this page](https://github.com/AlonsoAliaga/AlonsoPlus/wiki/Create-custom-placeholders) for more information.
