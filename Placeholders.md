@@ -18,6 +18,9 @@ Returns player's selected color. If player is not ranked, it returns empty strin
 ### %alonsoplus_lastcolor% (🔰 Added in 0.8-BETA)
 Returns player's selected color, last color if gradient. If player is not ranked, it returns empty string.\
 **Example:** §c or empty string
+### %alonsoplus_lastcolor_raw% (🔰 Added in 0.8.1-BETA)
+Returns player's selected color, last color if gradient. If player is not ranked, it returns empty string. Returns raw color.\
+**Example:** &c or empty string
 ### %alonsoplus_color_raw% (🔰 Added in 0.8-BETA)
 Returns player's selected color. If player is not ranked, it returns empty string. Returns raw color.\
 **Example:** &c or empty string
